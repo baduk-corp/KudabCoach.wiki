@@ -13,4 +13,5 @@ php -r "if (hash_file('sha384', 'composer-setup.php') === '48e3236262b34d30969dc
 php composer-setup.php
 php -r "unlink('composer-setup.php');"
 ```
-
+# Laravel
+Para a instalação do Framework Laravel precisamos abrir um terminal e digitar o seguinte comando: `composer global require laravel/installer`. Após instalado, é necessário incluir o laravel ao PATH com o caminho `%USERPROFILE%\AppData\Roaming\Composer\vendor\bin`
