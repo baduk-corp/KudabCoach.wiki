@@ -17,3 +17,6 @@ php -r "unlink('composer-setup.php');"
 Para a instalação do Framework Laravel precisamos abrir um terminal e digitar o seguinte comando: `composer global require laravel/installer`. Após instalado, é necessário incluir o laravel ao PATH com o caminho `%USERPROFILE%\AppData\Roaming\Composer\vendor\bin`
 
 Para testar pode ser executado o seguinte comando: `laravel new blog`
+
+# PostgreSQL
+Pode ser baixado no [link](https://www.enterprisedb.com/downloads/postgres-postgresql-downloads), escolhendo a ultima versão para Windows.
